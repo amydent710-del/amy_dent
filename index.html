@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Amy Dent - Clínica Dental</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="nav-logo">
+            <img src="https://i.postimg.cc/ZRVkJkM0/logo-amydent.png" alt="Amy Dent Logo">
+            <span class="brand-name">Amy <span class="highlight">Dent</span></span>
+        </div>
+        <nav class="nav-menu">
+            <a href="#inicio">Inicio</a>
+            <a href="#nosotros">Sobre Nosotros</a>
+            <a href="#noticias">Noticias</a>
+            <a href="#procedimientos">Procedimientos</a>
+            <a href="#precios">Precios</a>
+            <a href="#faq">FAQ</a>
+            <a href="#contacto">Contacto</a>
+            <a href="#carrito-seccion" class="cart-nav-btn"><i class="fas fa-shopping-cart"></i> <span id="cart-count">0</span></a>
+        </nav>
+    </header>
+
+    <section id="inicio" class="hero">
+        <div class="hero-content">
+            <h1>Tu mejor sonrisa empieza aquí</h1>
+            <p>Cuidado dental profesional con la tecnología más avanzada y un equipo humano excepcional.</p>
+        </div>
+    </section>
+
+    <section id="nosotros" class="about-section">
+        <div class="container">
+            <h2>Sobre Nosotros</h2>
+            <div class="about-grid">
+                <div class="about-card">
+                    <h3>Misión</h3>
+                    <p>Brindar atención odontológica integral de la más alta calidad, devolviendo la salud y la confianza a nuestros pacientes a través de tratamientos modernos, personalizados y un trato cálido y profesional.</p>
+                </div>
+                <div class="about-card">
+                    <h3>Visión</h3>
+                    <p>Ser la clínica dental líder y de referencia en nuestra región, reconocida por la excelencia de nuestros profesionales, la innovación tecnológica constante y la satisfacción absoluta de quienes confían su sonrisa en nosotros.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+   <section id="noticias" class="news-slider-section">
+    <!-- El título se queda centrado dentro de su contenedor normal -->
+    <div class="container">
+        <h2>Últimas Noticias</h2>
+        <p class="section-subtitle">Conoce nuestras instalaciones, campañas activas y el día a día de nuestro equipo médico.</p>
+    </div>
+    
+    <!-- El slider ahora es independiente y ocupará todo el ancho disponible -->
+    <div class="slider-container-fluid">
+        
+        <!-- Slide 1 -->
+        <div class="slide active">
+            <img src="https://i.postimg.cc/7YPRqQ3G/Whats-App-Image-2026-07-05-at-01-38-32.jpg" alt="Controles Mensuales de Ortodoncia">
+            <div class="slide-text">
+                <h3>Controles que Cuidan tu Sonrisa</h3>
+                <p>No olvides realizarte tus controles mensuales de ortodoncia. El seguimiento constante y los ajustes precisos garantizan menos tiempo de tratamiento y resultados totalmente seguros y duraderos.</p>
+            </div>
+        </div>
+
+        <!-- Slide 2 -->
+        <div class="slide">
+            <img src="https://i.postimg.cc/Hn01FcCp/Whats-App-Image-2026-07-05-at-01-27-36.jpg" alt="Instalaciones Modernas">
+            <div class="slide-text">
+                <h3>Equipamiento de Vanguardia</h3>
+                <p>Contamos con unidades dentales e instalaciones modernas diseñadas bajo estrictos estándares de bioseguridad y ergonomía, asegurando una experiencia cómoda y relajante en cada consulta.</p>
+            </div>
+        </div>
+
+        <!-- Slide 3 -->
+        <div class="slide">
+            <img src="https://i.postimg.cc/G2yCJg7w/Whats-App-Image-2026-07-05-at-01-28-15.jpg" alt="Diagnóstico Clínico">
+            <div class="slide-text">
+                <h3>Diagnóstico Preciso e Inmediato</h3>
+                <p>Analizamos de cerca cada caso mediante estudios radiográficos panorámicos avanzados. Un diagnóstico certero es el pilar fundamental para el éxito de tu plan de tratamiento.</p>
+            </div>
+        </div>
+
+        <!-- Slide 4 -->
+        <div class="slide">
+            <img src="https://i.postimg.cc/q7g0gv2v/Whats-App-Image-2026-07-05-at-01-19-27-(1).jpg" alt="Cirugía Oral">
+            <div class="slide-text">
+                <h3>Intervenciones Quirúrgicas Especializadas</h3>
+                <p>Nuestro staff de cirujanos y asistentes altamente capacitados trabaja de manera coordinada utilizando instrumentación estéril de última generación para procedimientos seguros y mínimamente invasivos.</p>
+            </div>
+        </div>
+
+        <!-- Slide 5 -->
+        <div class="slide">
+            <img src="https://i.postimg.cc/y8pCqC2J/Whats-App-Image-2026-07-05-at-01-19-27.jpg" alt="Equipo Profesional Amy Dent">
+            <div class="slide-text">
+                <h3>Compromiso Profesional Absoluto</h3>
+                <p>En Amy Dent, tu salud está en manos de un equipo odontológico multidisciplinario que comparte una meta común: cuidar de ti hoy, para asegurar tu mejor sonrisa mañana.</p>
+            </div>
+        </div>
+
+        <!-- Slide 6: Ubicación Machachi -->
+        <div class="slide">
+            <img src="https://i.postimg.cc/xTb2qPH0/Whats-App-Image-2026-07-07-at-17-09-24.jpg" alt="Ubicación Amy Dent Machachi">
+            <div class="slide-text">
+                <h3>Nuestra Casa en Machachi: Entorno Amigable y Limpio</h3>
+                <p>Nos enorgullece atenderte en el corazón de Machachi, un rincón caracterizado por su calidez, aire puro y calles limpias. Diseñamos un espacio accesible y acogedor que refleja la armonía de nuestra comunidad para que disfrutes de tu consulta en un ambiente de total bienestar.</p>
+            </div>
+        </div>
+
+        <!-- Botones de Navegación -->
+        <button class="slider-btn prev-btn" onclick="cambiarSlide(-1)">&#10094;</button>
+        <button class="slider-btn next-btn" onclick="cambiarSlide(1)">&#10095;</button>
+    </div>
+</section>
+
+<section id="procedimientos" class="procedures-section">
+    <div class="container">
+        <h2>Nuestros Procedimientos</h2>
+        <p class="section-subtitle">Tratamientos especializados para el cuidado de tu salud oral.</p>
+        
+        <div class="procedures-grid">
+            <!-- 1. Limpieza Dental -->
+            <div class="procedure-card">
+                <img src="https://www.bupasalud.com.ec/sites/default/files/styles/640_x_400/public/articulos/2024-09/fotos/alimentos-prohibidos-despues-de-limpieza-dental-1.jpg" alt="Limpieza Dental" class="procedure-img">
+                <div class="procedure-info">
+                    <h3>Limpieza Dental</h3>
+                    <p>Eliminación de sarro y placa bacteriana para prevenir caries y enfermedades de las encías. Incluye profilaxis y pulido dental.</p>
+                </div>
+            </div>
+
+            <!-- 2. Ortodoncia -->
+            <div class="procedure-card">
+                <img src="https://images.squarespace-cdn.com/content/v1/59303b953e00bebc0feaff9f/d6df1776-ac35-4094-b353-e4d9b9087682/ortodoncia-clinica-dental-murcia.jpeg" alt="Ortodoncia" class="procedure-img">
+                <div class="procedure-info">
+                    <h3>Ortodoncia</h3>
+                    <p>Corrección de la posición de los dientes y problemas de mordida mediante brackets tradicionales o alineadores invisibles.</p>
+                </div>
+            </div>
+
+            <!-- 3. Endodoncia -->
+            <div class="procedure-card">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT1buHoQycKfM5dpoXDoxEX-8X4Vd8kHPD7kkXPNuZDDBef7MffPrZk5WI&s=10" alt="Endodoncia" class="procedure-img">
+                <div class="procedure-info">
+                    <h3>Endodoncia</h3>
+                    <p>Tratamiento de conducto para salvar piezas dentales dañadas o infectadas profundamente, aliviando el dolor por completo.</p>
+                </div>
+            </div>
+
+            <!-- 4. Cirugía General -->
+            <div class="procedure-card">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR41RbWyE01OOfa55g6SYNNfrxq7dXuyWq0ZbFdaSo93g&s=10" alt="Cirugía General" class="procedure-img">
+                <div class="procedure-info">
+                    <h3>Cirugía General</h3>
+                    <p>Extracciones complejas, manejo de tejidos orales y procedimientos quirúrgicos bucales básicos con el menor impacto y rápida recuperación.</p>
+                </div>
+            </div>
+
+            <!-- 5. Cirugía de Terceros Molares -->
+            <div class="procedure-card">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQa0t_gc9izYf0tDhiXsqHTszV49nnqDqODkD4pFRoXP10nKUmYr8ie4QCm&s=10" alt="Cirugía de Terceros Molares" class="procedure-img">
+                <div class="procedure-info">
+                    <h3>Terceros Molares</h3>
+                    <p>Extracción especializada de los cordales (muelas del juicio), previniendo el apiñamiento dental, dolor o infecciones en la zona posterior.</p>
+                </div>
+            </div>
+
+            <!-- 6. Retiro de Ortodoncia -->
+            <div class="procedure-card">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQSZ3tnRFFf965sAj9cXtFmUZcGtfq4dO3oi9y_Cbr_Kw&s=10" alt="Retiro de Ortodoncia" class="procedure-img">
+                <div class="procedure-info">
+                    <h3>Retiro de Ortodoncia</h3>
+                    <p>Remoción segura de brackets y limpieza profunda del esmalte dental para eliminar residuos de resina, dejando tus dientes listos para lucir tu nueva sonrisa.</p>
+                </div>
+            </div>
+
+            <!-- 7. Recorte de Encías -->
+            <div class="procedure-card">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT5c2mJQW3LcDYTzg4mjRUEMiBLMvGk_jNNXuWHMuHYRA&s=10" alt="Recorte de Encías" class="procedure-img">
+                <div class="procedure-info">
+                    <h3>Recorte de Encías</h3>
+                    <p>Procedimiento estético para armonizar y equilibrar el contorno de tus encías, reduciendo la sonrisa gingival y haciendo que tus dientes luzcan más amplios.</p>
+                </div>
+            </div>
+
+            <!-- 8. Carillas Dentales -->
+            <div class="procedure-card">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSUiADgFLenxPwhELZq4pC31dHtdEFnUdtfH5tyXhrOOg&s=10" alt="Carillas" class="procedure-img">
+                <div class="procedure-info">
+                    <h3>Carillas Dentales</h3>
+                    <p>Láminas de alta estética diseñadas a medida para corregir la forma, el color, el tamaño o el espaciado de tus dientes de manera inmediata.</p>
+                </div>
+            </div>
+
+            <!-- 9. Extracción de Pieza Dental -->
+            <div class="procedure-card">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTGk97gxXxvxnYfcz0KCxzOERlUeLWuFx2F2S8uKD-3bcxEnwR3njAjW8A&s=10" alt="Extracción de una sola pieza" class="procedure-img">
+                <div class="procedure-info">
+                    <h3>Extracción de Pieza Dental</h3>
+                    <p>Retiro seguro, cuidadoso y bajo anestesia local de una sola pieza dental dañada que no puede ser restaurada, garantizando el máximo confort.</p>
+                </div>
+            </div>
+
+            <!-- 10. Restauraciones Estéticas -->
+            <div class="procedure-card">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRQf2PLoH9z_aCfrHAlvR49IfL-QylKmn7Hfr-nyK76Gw&s=10" alt="Restauraciones Estéticas" class="procedure-img">
+                <div class="procedure-info">
+                    <h3>Restauraciones Estéticas</h3>
+                    <p>Eliminación de caries y colocación de resinas de alta calidad (calzas) del mismo tono del diente, devolviendo la fuerza y la estética natural.</p>
+                </div>
+            </div>
+
+            <!-- 11. Retenedores -->
+            <div class="procedure-card">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS0x7QZPYmZKrL08UCIXArEOf81QuMAsbM67hMlMKmKDQ&s=10" alt="Retenedores" class="procedure-img">
+                <div class="procedure-info">
+                    <h3>Retenedores</h3>
+                    <p>Dispositivos fijos o removibles esenciales tras finalizar la ortodoncia. Mantienen tus dientes alineados y evitan que se muevan con el tiempo.</p>
+                </div>
+            </div>
+
+            <!-- 12. Blanqueamiento Dental -->
+            <div class="procedure-card">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQtEuL0QAIo14IBnZjxuu5O01HHVNDmu8AUhvoolssTTw&s=10" alt="Blanqueamiento" class="procedure-img">
+                <div class="procedure-info">
+                    <h3>Blanqueamiento Dental</h3>
+                    <p>Tratamiento clínico avanzado para aclarar el tono de tus dientes de forma rápida y segura, eliminando manchas y devolviéndole el brillo a tu sonrisa.</p>
+                </div>
+            </div>
+
+        </div> 
+    </div> 
+</section>
+
+   <section id="precios" class="pricing-section">
+    <div class="container">
+        <h2>Costos y Cotización</h2>
+        <div class="pricing-grid">
+            <div class="services-list">
+                <h3>Selecciona tus tratamientos</h3>
+                
+                <!-- 1. Limpieza Dental -->
+                <div class="service-item">
+                    <span>Limpieza Dental Estándar</span>
+                    <span class="price">$20.00</span>
+                    <button class="btn-add" onclick="agregarAlCarrito('Limpieza Dental', 20)">Añadir</button>
+                </div>
+                
+                <!-- 2. Ortodoncia -->
+                <div class="service-item">
+                    <span>Ortodoncia (Pago mensual)</span>
+                    <span class="price">$30.00</span>
+                    <button class="btn-add" onclick="agregarAlCarrito('Ortodoncia (Inicial)', 30)">Añadir</button>
+                </div>
+                
+                <!-- 3. Endodoncia -->
+                <div class="service-item">
+                    <span>Endodoncia (Tratamiento de Conducto)</span>
+                    <span class="price">$120.00</span>
+                    <button class="btn-add" onclick="agregarAlCarrito('Endodoncia', 120)">Añadir</button>
+                </div>
+                
+                <!-- 4. Cirugía General -->
+                <div class="service-item">
+                    <span>Cirugía General Bucal</span>
+                    <span class="price">$120.00</span>
+                    <button class="btn-add" onclick="agregarAlCarrito('Cirugía General', 120)">Añadir</button>
+                </div>
+
+                <!-- 5. Terceros Molares -->
+                <div class="service-item">
+                    <span>Cirugía de Terceros Molares (Por pieza)</span>
+                    <span class="price">$70.00</span>
+                    <button class="btn-add" onclick="agregarAlCarrito('Terceros Molares', 70)">Añadir</button>
+                </div>
+
+                <!-- 6. Retiro de Ortodoncia -->
+                <div class="service-item">
+                    <span>Retiro de Ortodoncia + Limpieza profunda</span>
+                    <span class="price">$60.00</span>
+                    <button class="btn-add" onclick="agregarAlCarrito('Retiro de Ortodoncia', 60)">Añadir</button>
+                </div>
+
+                <!-- 7. Recorte de Encías -->
+                <div class="service-item">
+                    <span>Recorte de Encías (Gingivoplastia)</span>
+                    <span class="price">$80.00</span>
+                    <button class="btn-add" onclick="agregarAlCarrito('Recorte de Encías', 80)">Añadir</button>
+                </div>
+
+                <!-- 8. Carillas Dentales -->
+                <div class="service-item">
+                    <span>Carillas Dentales (Por pieza)</span>
+                    <span class="price">$150.00</span>
+                    <button class="btn-add" onclick="agregarAlCarrito('Carillas Dentales', 150)">Añadir</button>
+                </div>
+
+                <!-- 9. Extracción de Pieza Dental -->
+                <div class="service-item">
+                    <span>Extracción de Pieza Dental Simple</span>
+                    <span class="price">$40.00</span>
+                    <button class="btn-add" onclick="agregarAlCarrito('Extracción de Pieza', 40)">Añadir</button>
+                </div>
+
+                <!-- 10. Restauraciones Estéticas -->
+                <div class="service-item">
+                    <span>Restauraciones Estéticas (Calzas de Resina)</span>
+                    <span class="price">$35.00</span>
+                    <button class="btn-add" onclick="agregarAlCarrito('Restauraciones Estéticas', 35)">Añadir</button>
+                </div>
+
+                <!-- 11. Retenedores -->
+                <div class="service-item">
+                    <span>Retenedores Post-Ortodoncia (Por arcada)</span>
+                    <span class="price">$65.00</span>
+                    <button class="btn-add" onclick="agregarAlCarrito('Retenedores', 65)">Añadir</button>
+                </div>
+
+                <!-- 12. Blanqueamiento Dental -->
+                <div class="service-item">
+                    <span>Blanqueamiento Dental Avanzado</span>
+                    <span class="price">$110.00</span>
+                    <button class="btn-add" onclick="agregarAlCarrito('Blanqueamiento Dental', 110)">Añadir</button>
+                </div>
+            </div>
+
+            <!-- Caja del Presupuesto (Carrito) -->
+            <div id="carrito-seccion" class="cart-box">
+                <h3><i class="fas fa-shopping-cart"></i> Tu Presupuesto</h3>
+                <div id="cart-items">
+                    <p class="empty-cart">No has seleccionado ningún procedimiento aún.</p>
+                </div>
+                <div class="cart-total">
+                    <strong>Total Estimado:</strong>
+                    <span id="cart-total-val">$0.00</span>
+                </div>
+                <button class="btn-whatsapp-cart" onclick="enviarPresupuestoWhatsApp()">
+                    <i class="fab fa-whatsapp"></i> Enviar Consulta a WhatsApp
+                </button>
+            </div>
+        </div>
+    </div>
+</section>
+
+    <section id="faq" class="faq-section">
+    <div class="container">
+        <h2>Preguntas Frecuentes</h2>
+        
+        <!-- 1. Limpieza -->
+        <div class="faq-item">
+            <h4>¿Cada cuánto debo hacerme una limpieza dental?</h4>
+            <p>Lo recomendable es realizarla cada 6 meses para prevenir la acumulación de sarro severo y detectar problemas a tiempo.</p>
+        </div>
+        
+        <!-- 2. Financiamiento -->
+        <div class="faq-item">
+            <h4>¿Ofrecen opciones de financiamiento para Ortodoncia?</h4>
+            <p>Sí, contamos con planes de pago mensuales y facilidades de financiamiento directo tras tu diagnóstico inicial.</p>
+        </div>
+
+        <!-- 3. Dolor / Anestesia -->
+        <div class="faq-item">
+            <h4>¿Los tratamientos como la endodoncia o extracciones duelen?</h4>
+            <p>No. Utilizamos técnicas de anestesia local avanzada para garantizar que el procedimiento sea completamente indoloro y cómodo para ti.</p>
+        </div>
+
+        <!-- 4. Terceros Molares -->
+        <div class="faq-item">
+            <h4>¿Es estrictamente necesario extraer los terceros molares (cordales)?</h4>
+            <p>Solo si no tienen espacio suficiente, causan dolor, dañan los dientes vecinos o alteran la alineación de tu ortodoncia.</p>
+        </div>
+
+        <!-- 5. Blanqueamiento -->
+        <div class="faq-item">
+            <h4>¿El blanqueamiento dental daña el esmalte de los dientes?</h4>
+            <p>No, siempre que sea realizado por profesionales. Utilizamos geles certificados que aclaran el tono sin debilitar la estructura dental.</p>
+        </div>
+
+        <!-- 6. Carillas Duración -->
+        <div class="faq-item">
+            <h4>¿Cuánto tiempo duran las carillas dentales?</h4>
+            <p>Dependiendo del material (resina o porcelana) y de tus cuidados personales, pueden durar perfectamente entre 5 y 15 años.</p>
+        </div>
+    </div>
+</section>
+
+    <section id="contacto" class="contact-section">
+        <div class="container">
+            <h2>Contacto y Ubicación</h2>
+            <div class="contact-grid">
+                <form class="contact-form" id="formularioContacto">
+                    <input type="text" id="nombreContacto" placeholder="Tu Nombre Completo" required>
+                    <input type="email" id="correoContacto" placeholder="Tu Correo Electrónico" required>
+                    <input type="tel" id="telefonoContacto" placeholder="Tu Teléfono" required>
+                    <textarea id="mensajeContacto" placeholder="¿En qué procedimiento estás interesado?" rows="5" required></textarea>
+                    <button type="submit" class="btn-submit"><i class="fab fa-whatsapp"></i> Enviar a WhatsApp</button>
+                </form>
+                <div class="map-container">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15959.253684074218!2d-78.5000!3d-0.1800!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMMKwMTAnMDAuMCJTIDc4wrAzMCcwMC4wIlc!5e0!3m2!1ses!2sec!4v1625000000000!5m2!1ses!2sec" allowfullscreen="" loading="lazy"></iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+   <footer>
+    <div class="footer-overlay"></div> <!-- Capa oscura para que el texto resalte sobre el fondo -->
+    <div class="container footer-content">
+        <div class="footer-brand">
+            <p class="footer-copyright">© 2026 Amy Dent. Todos los derechos reservados.</p>
+            <p class="footer-slogan">Tu mejor sonrisa empieza aquí.</p>
+        </div>
+        
+        <div class="footer-social-section">
+            <h3>Síguenos en nuestras redes</h3>
+            <div class="social-links">
+                <!-- Enlace de Facebook con nombre de usuario -->
+                <a href="https://www.facebook.com/share/1Gi6zx8shR/" target="_blank" class="social-item">
+                    <span class="icon-wrapper fb"><i class="fab fa-facebook-f"></i></span>
+                    <span class="social-name">Amy Dent</span>
+                </a>
+                
+                <!-- Enlace de TikTok con nombre de usuario -->
+                <a href="https://vt.tiktok.com/ZSCpdfhWv/" target="_blank" class="social-item">
+                    <span class="icon-wrapper tt"><i class="fab fa-tiktok"></i></span>
+                    <span class="social-name">@amydent</span>
+                </a>
+            </div>
+        </div>
+    </div>
+</footer>
+    <a href="https://wa.me/593939118021?text=Hola,%20me%20gustaría%20agendar%20una%20cita%20en%20Amy%20Dent." class="whatsapp-float" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <script src="script.js"></script>
+</body>
+</html>

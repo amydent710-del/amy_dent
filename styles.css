@@ -1,0 +1,764 @@
+:root {
+    --primary-color: #d11374; 
+    --secondary-color: #4ac2e4; 
+    --dark-neutral: #333333; 
+    --light-neutral: #f8f9fa; 
+    --silver: #8a8d91; 
+    --white: #ffffff;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    scroll-behavior: smooth;
+}
+
+body {
+    color: var(--dark-neutral);
+    background-color: var(--white);
+    line-height: 1.6;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 60px 0;
+}
+
+h2 {
+    text-align: center;
+    font-size: 2.5rem;
+    color: var(--dark-neutral);
+    margin-bottom: 30px;
+    position: relative;
+}
+
+h2::after {
+    content: '';
+    display: block;
+    width: 60px;
+    height: 4px;
+    background-color: var(--primary-color);
+    margin: 10px auto 0 auto;
+    border-radius: 2px;
+}
+
+/* NAVBAR */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 5%;
+    background-color: var(--white);
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.nav-logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.nav-logo img {
+    height: 50px;
+    width: auto;
+}
+
+.brand-name {
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: var(--silver);
+}
+
+.brand-name .highlight {
+    color: var(--primary-color);
+}
+
+.nav-menu {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.nav-menu a {
+    text-decoration: none;
+    color: var(--dark-neutral);
+    font-weight: 500;
+    transition: color 0.3s;
+}
+
+.nav-menu a:hover {
+    color: var(--primary-color);
+}
+
+.cart-nav-btn {
+    position: relative;
+    background-color: var(--light-neutral);
+    padding: 8px 15px;
+    border-radius: 20px;
+}
+
+#cart-count {
+    background-color: var(--primary-color);
+    color: white;
+    font-size: 0.8rem;
+    padding: 2px 6px;
+    border-radius: 50%;
+    position: absolute;
+    top: -5px;
+    right: -5px;
+}
+
+/* ==========================================================================
+   HERO SECCIÓN OPTIMIZADO - CUADRO EN LA ESQUINA INFERIOR DERECHA
+   ========================================================================== */
+.hero {
+    background: url('https://i.postimg.cc/65sd07QD/Whats-App-Image-2026-07-05-at-01-13-30.jpg') no-repeat center center/cover;
+    height: 115vh; 
+    width: 100%;
+    display: flex;
+    justify-content: flex-end; 
+    align-items: flex-end; 
+    padding: 40px 5%; 
+    position: relative;
+    box-sizing: border-box;
+}
+
+.hero-content {
+    background: rgba(255, 255, 255, 0.85); 
+    padding: 35px 40px;
+    border-radius: 20px;
+    max-width: 460px; 
+    text-align: left; 
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    box-shadow: 0 15px 35px rgba(209, 19, 116, 0.12);
+    border: 1px solid rgba(255, 255, 255, 0.6);
+    margin-bottom: 20px; 
+}
+
+.hero-content h1 {
+    font-size: 2.6rem; 
+    color: #1a1a1a;
+    margin-bottom: 15px;
+    font-weight: 800;
+    line-height: 1.2;
+    letter-spacing: -0.5px;
+}
+
+.hero-content p {
+    font-size: 1.15rem;
+    color: #444444;
+    line-height: 1.5;
+    margin-bottom: 20px;
+    font-weight: 600;
+}
+
+.hero-content .btn-cotizador {
+    background: #d11374; 
+    color: #ffffff;
+    padding: 12px 28px;
+    border-radius: 50px;
+    font-size: 1rem;
+    font-weight: 700;
+    border: none;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+.hero-content .btn-cotizador:hover {
+    background: #b00f60;
+}
+
+/* SOBRE NOSOTROS */
+.about-section {
+    background-color: var(--light-neutral);
+}
+
+.about-grid {
+    display: flex;
+    gap: 30px;
+    margin-top: 40px;
+}
+
+.about-card {
+    flex: 1;
+    background-color: var(--white);
+    padding: 40px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.02);
+    border-top: 4px solid var(--secondary-color);
+}
+
+.about-card h3 {
+    margin-bottom: 15px;
+    color: var(--primary-color);
+}
+
+/* ==========================================================================
+   SECCIÓN CARRUSEL NOTICIAS / DIAGNÓSTICO (TEXTO ABAJO Y IMAGEN COMPLETA)
+   ========================================================================== */
+.news-slider-section {
+    padding: 60px 0; 
+    background-color: #fcfcfc;
+}
+
+/* Contenedor centrado que se adapta al alto del contenido (imagen + texto abajo) */
+.slider-container-fluid {
+    position: relative;
+    width: 90%;            
+    max-width: 950px;      /* Centrado óptimo como en tu captura de Machachi */
+    margin: 30px auto 0 auto; 
+    background: var(--white); 
+    border-radius: 20px;   
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.06);
+    overflow: hidden;
+}
+
+/* Los slides ahora manejan un flujo vertical (flex-direction: column) */
+.slide {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    opacity: 0; 
+    visibility: hidden;
+    transition: opacity 0.5s ease-in-out, visibility 0.5s ease-in-out;
+    z-index: 1;
+}
+
+/* El slide activo se vuelve relativo para empujar el contenedor según su altura real */
+.slide.active {
+    opacity: 1;
+    visibility: visible;
+    position: relative;
+    z-index: 2;
+}
+
+/* Ajuste de imagen para que muestre el 100% de su tamaño sin recortar esquinas */
+.slide img {
+    width: 100%;
+    height: auto;
+    max-height: 500px; /* Evita que fotos muy verticales se desproporcionen */
+    object-fit: contain; 
+    background-color: #f4f4f4; /* Fondo neutro por si la imagen es más angosta */
+}
+
+/* Caja de texto movida abajo de la imagen de forma elegante */
+.slide-text {
+    width: 100%;
+    background: var(--white);
+    padding: 30px 40px;
+    box-sizing: border-box;
+    border-top: 1px solid #eee;
+    text-align: left;
+}
+
+.slide-text h3 {
+    font-size: 1.7rem;
+    color: #1a1a1a;
+    margin-bottom: 12px;
+    font-weight: 700;
+}
+
+.slide-text p {
+    font-size: 1.05rem;
+    color: #555;
+    line-height: 1.6;
+    font-weight: 400;
+}
+
+/* Flechas de navegación centradas verticalmente respecto a la imagen */
+.slider-btn {
+    position: absolute;
+    top: 40%; /* Alineadas a la altura promedio de la foto */
+    transform: translateY(-50%);
+    background: rgba(209, 19, 116, 0.9); 
+    color: white;
+    border: none;
+    width: 46px;
+    height: 46px;
+    border-radius: 50%;
+    font-size: 1.1rem;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    z-index: 10; 
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.slider-btn:hover {
+    background: #b00f60;
+    transform: translateY(-50%) scale(1.1);
+}
+
+.prev-btn { left: 20px; }
+.next-btn { right: 20px; }
+
+/* PROCEDIMIENTOS */
+.section-subtitle {
+    text-align: center;
+    margin-bottom: 40px;
+    color: #777;
+}
+
+.procedures-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+}
+
+.procedure-card {
+    background-color: var(--white);
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+    transition: transform 0.3s;
+}
+
+.procedure-card:hover {
+    transform: translateY(-5px);
+}
+
+.procedure-img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.procedure-info {
+    padding: 20px;
+}
+
+/* COTIZADOR / PRECIOS */
+.pricing-section {
+    background-color: var(--light-neutral);
+}
+
+.pricing-grid {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 40px;
+    margin-top: 30px;
+}
+
+.services-list {
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.02);
+}
+
+
+.service-item {
+    display: grid;
+    /* Divide la fila en 3 columnas fijas: 
+       1ra (Nombre): toma el espacio restante (1fr)
+       2da (Precio): ancho fijo de 120px perfectamente alineado
+       3ra (Botón): ancho fijo de 90px al extremo derecho */
+    grid-template-columns: 1fr 120px 90px;
+    align-items: center;
+    gap: 15px;
+    padding: 15px 0;
+    border-bottom: 1px solid #eee;
+}
+
+.service-item .price {
+    font-weight: 600;
+    color: var(--primary-color);
+    text-align: right; /* Mantiene todos los números alineados perfectamente bajo una misma vertical */
+    padding-right: 15px; /* Pequeña separación estética antes del botón */
+}
+
+.btn-add {
+    background-color: var(--secondary-color);
+    color: white;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 15px;
+    cursor: pointer;
+    transition: background 0.2s;
+    width: 100%; /* Hace que todos los botones tengan exactamente el mismo tamaño */
+    text-align: center;
+}
+
+
+.btn-add:hover {
+    background-color: #3aaecf;
+}
+
+.cart-box {
+    background-color: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 5px 25px rgba(0,0,0,0.08);
+    border: 1px solid #ebd3e0;
+    height: fit-content;
+    position: sticky;
+    top: 100px;
+}
+
+.cart-item-added {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+    font-size: 0.95rem;
+}
+
+.btn-remove {
+    background: none;
+    border: none;
+    color: #ff4d4d;
+    cursor: pointer;
+}
+
+.cart-total {
+    margin-top: 20px;
+    padding-top: 15px;
+    border-top: 2px dashed #eee;
+    display: flex;
+    justify-content: space-between;
+    font-size: 1.1rem;
+}
+
+.btn-whatsapp-cart {
+    width: 100%;
+    background-color: #25d366;
+    color: white;
+    border: none;
+    padding: 12px;
+    border-radius: 25px;
+    font-weight: 600;
+    margin-top: 20px;
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    transition: background 0.3s;
+}
+
+.btn-whatsapp-cart:hover {
+    background-color: #1ebd57;
+}
+
+/* FAQ */
+.faq-item {
+    background: #fff;
+    padding: 20px;
+    margin-bottom: 15px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.02);
+}
+
+.faq-section h4 {
+    color: var(--primary-color);
+    margin-bottom: 5px;
+}
+
+/* CONTACTO Y MAPA */
+.contact-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+}
+
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.contact-form input, .contact-form textarea {
+    padding: 15px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    outline: none;
+    width: 100%;
+}
+
+.btn-submit {
+    background-color: #25d366;
+    color: white;
+    border: none;
+    padding: 15px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: 600;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    transition: background 0.3s;
+}
+
+.btn-submit:hover {
+    background-color: #1ebd57;
+}
+
+.map-container iframe {
+    width: 100%;
+    height: 100%;
+    min-height: 350px;
+    border: 0;
+    border-radius: 10px;
+}
+
+/* ==========================================================================
+   FOOTER PREMIUM CON IMAGEN DE FONDO Y REDES DETALLADAS
+   ========================================================================== */
+footer {
+    position: relative;
+    /* Imagen de fondo estética de odontología */
+    background: url('https://images.unsplash.com/photo-1629909613654-28e377c37b09?q=80&w=2070&auto=format&fit=cover') no-repeat center center/cover;
+    color: #ffffff;
+    padding: 60px 0 40px 0;
+    overflow: hidden;
+}
+
+/* Capa oscura superpuesta para asegurar el contraste de las letras blancas */
+.footer-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(135deg, rgba(26, 26, 26, 0.95) 0%, rgba(209, 19, 116, 0.2) 100%);
+    z-index: 1;
+}
+
+/* Forzar a que el contenedor flote sobre la capa oscura */
+.footer-content {
+    position: relative;
+    z-index: 2;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 40px;
+}
+
+/* Bloque Izquierdo: Marca y Slogans */
+.footer-brand {
+    flex: 1;
+    min-width: 280px;
+}
+
+.footer-copyright {
+    font-size: 1.1rem;
+    font-weight: 600;
+    margin-bottom: 5px;
+    color: #ffffff;
+}
+
+.footer-slogan {
+    font-size: 0.95rem;
+    color: #4ac2e4; /* Tu color secundario para resaltar */
+    font-weight: 500;
+    letter-spacing: 0.5px;
+}
+
+/* Bloque Derecho: Redes Sociales Tituladas */
+.footer-social-section {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    align-items: flex-start;
+}
+
+.footer-social-section h3 {
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: #ffffff;
+    position: relative;
+    padding-bottom: 5px;
+}
+
+/* Línea decorativa debajo del título de redes */
+.footer-social-section h3::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 40px;
+    height: 3px;
+    background-color: #d11374; /* Tu color primario */
+    border-radius: 2px;
+}
+
+.social-links {
+    display: flex;
+    flex-direction: column; /* Coloca una red debajo de la otra de forma ordenada */
+    gap: 12px;
+}
+
+/* Ítem individual de red social */
+.social-item {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    text-decoration: none;
+    color: #e0e0e0;
+    transition: all 0.3s ease;
+    padding: 6px 12px;
+    border-radius: 30px;
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+/* Contenedor circular para el icono */
+.icon-wrapper {
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #ffffff;
+    font-size: 1rem;
+    transition: transform 0.3s ease;
+}
+
+.icon-wrapper.fb { background-color: #1877f2; }
+.icon-wrapper.tt { background-color: #000000; }
+
+.social-name {
+    font-size: 1rem;
+    font-weight: 600;
+}
+
+/* Efectos hover elegantes */
+.social-item:hover {
+    color: #ffffff;
+    background: rgba(255, 255, 255, 0.15);
+    border-color: rgba(255, 255, 255, 0.3);
+    transform: translateX(5px); /* Se desplaza ligeramente a la derecha */
+}
+
+.social-item:hover .icon-wrapper {
+    transform: scale(1.1) rotate(8deg);
+}
+
+/* ==========================================================================
+   ADAPTACIÓN RESPONSIVE PARA MÓVILES
+   ========================================================================== */
+@media (max-width: 768px) {
+    .footer-content {
+        flex-direction: column;
+        text-align: center;
+        gap: 30px;
+    }
+    
+    .footer-social-section {
+        align-items: center;
+    }
+    
+    .footer-social-section h3::after {
+        left: 50%;
+        transform: translateX(-50%);
+    }
+    
+    .social-item:hover {
+        transform: translateY(-2px); /* En móvil es mejor que flote hacia arriba */
+    }
+}
+
+/* WHATSAPP FLOAT */
+.whatsapp-float {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    background-color: #25d366;
+    color: white;
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 30px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+    z-index: 1000;
+    transition: transform 0.3s;
+}
+
+.whatsapp-float:hover {
+    transform: scale(1.1);
+}
+
+/* ==========================================================================
+   MEDIAS QUERIES DISPOSITIVOS MÓVILES (RESPONSIVE COMPLETO)
+   ========================================================================== */
+@media (max-width: 768px) {
+    .navbar { 
+        flex-direction: column; 
+        gap: 15px; 
+    }
+    
+    .about-grid, .pricing-grid, .contact-grid { 
+        grid-template-columns: 1fr; 
+        flex-direction: column; 
+    }
+    
+    .footer-content { 
+        flex-direction: column; 
+    }
+
+    .hero {
+        justify-content: center;
+        align-items: center;
+        padding: 20px;
+    }
+    
+    .hero-content {
+        max-width: 100%;
+        padding: 30px 20px;
+        text-align: center;
+        margin-bottom: 0;
+        background: rgba(255, 255, 255, 0.92); 
+    }
+    
+    .hero-content h1 {
+        font-size: 2.1rem;
+    }
+    
+    .hero-content p {
+        font-size: 1.05rem;
+    }
+
+    /* Ajustes para móviles con texto abajo */
+    .slider-container-fluid {
+        width: 92%;        
+    }
+    
+    .slide-text {
+        padding: 20px;
+    }
+
+    .slide-text h3 { 
+        font-size: 1.4rem; 
+    }
+    
+    .slide-text p { 
+        font-size: 0.95rem; 
+    }
+    
+    .slider-btn {
+        width: 40px;
+        height: 40px;
+        top: 30%; /* Reajustado para que en móvil no tape las flechas al texto */
+    }
+    
+    .prev-btn { left: 10px; }
+    .next-btn { right: 10px; }
+}
