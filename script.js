@@ -28,12 +28,14 @@ function actualizarInterfazCarrito() {
     const cartCount = document.getElementById('cart-count');
     const cartTotalVal = document.getElementById('cart-total-val');
     
+    if (!cartItemsContainer) return;
+    
     cartItemsContainer.innerHTML = '';
     
     if (carrito.length === 0) {
         cartItemsContainer.innerHTML = '<p class="empty-cart">No has seleccionado ningún procedimiento aún.</p>';
-        cartCount.textContent = '0';
-        cartTotalVal.textContent = '$0.00';
+        if (cartCount) cartCount.textContent = '0';
+        if (cartTotalVal) cartTotalVal.textContent = '$0.00';
         return;
     }
     
@@ -48,9 +50,9 @@ function actualizarInterfazCarrito() {
         const itemElement = document.createElement('div');
         itemElement.classList.add('cart-item-added');
         itemElement.innerHTML = `
-            <span>${item.nombre} x${item.cantidad}</span>
+            <span>${item.nombre} ${item.cantidad > 1 ? `x${item.cantidad}` : ''}</span>
             <span>$${subtotal.toFixed(2)} 
-                <button class="btn-remove" onclick="removerDelCarrito('${item.nombre}')">
+                <button class="btn-remove" onclick="removerDelCarrito('${item.nombre}')" title="Eliminar">
                     <i class="fas fa-trash"></i>
                 </button>
             </span>
@@ -58,8 +60,8 @@ function actualizarInterfazCarrito() {
         cartItemsContainer.appendChild(itemElement);
     });
     
-    cartCount.textContent = totalItems;
-    cartTotalVal.textContent = `$${total.toFixed(2)}`;
+    if (cartCount) cartCount.textContent = totalItems;
+    if (cartTotalVal) cartTotalVal.textContent = `$${total.toFixed(2)}`;
 }
 
 function enviarPresupuestoWhatsApp() {
@@ -74,7 +76,7 @@ function enviarPresupuestoWhatsApp() {
     carrito.forEach(item => {
         const subtotal = item.precio * item.cantidad;
         total += subtotal;
-        mensaje += `🦷 *${item.nombre}* (x${item.cantidad}) - $${subtotal.toFixed(2)}\n`;
+        mensaje += `🦷 *${item.nombre}* ${item.cantidad > 1 ? `(x${item.cantidad})` : ''} - $${subtotal.toFixed(2)}\n`;
     });
     
     mensaje += `\n💵 *Total Estimado: $${total.toFixed(2)}*\n\n`;
@@ -90,9 +92,11 @@ function enviarPresupuestoWhatsApp() {
 // ==========================================
 let currentSlideIndex = 0;
 const slides = document.querySelectorAll('.slide');
-let sliderInterval = setInterval(() => cambiarSlide(1), 10000); // 10 segundos automático
+let sliderInterval = null;
 
 function mostrarSlide(index) {
+    if (slides.length === 0) return;
+
     if (index >= slides.length) currentSlideIndex = 0;
     else if (index < 0) currentSlideIndex = slides.length - 1;
     else currentSlideIndex = index;
@@ -102,29 +106,42 @@ function mostrarSlide(index) {
 }
 
 function cambiarSlide(direccion) {
+    if (slides.length === 0) return;
     clearInterval(sliderInterval); // Reinicia el contador si el usuario hace clic manual
     mostrarSlide(currentSlideIndex + direccion);
     sliderInterval = setInterval(() => cambiarSlide(1), 10000); 
+}
+
+// Inicializar carrusel automático de manera segura si existen elementos
+if (slides.length > 0) {
+    mostrarSlide(currentSlideIndex);
+    sliderInterval = setInterval(() => cambiarSlide(1), 10000);
 }
 
 
 // ==========================================
 // 3. ENVIAR FORMULARIO DE CONTACTO A WHATSAPP
 // ==========================================
-document.getElementById('formularioContacto').addEventListener('submit', function(event) {
-    event.preventDefault();
+document.addEventListener('DOMContentLoaded', () => {
+    const formularioContacto = document.getElementById('formularioContacto');
     
-    const nombre = document.getElementById('nombreContacto').value;
-    const correo = document.getElementById('correoContacto').value;
-    const telefono = document.getElementById('telefonoContacto').value;
-    const mensajeTexto = document.getElementById('mensajeContacto').value;
-    
-    let mensajeWhatsApp = `¡Hola Amy Dent! 🌟 He enviado mis datos desde el formulario web:\n\n`;
-    mensajeWhatsApp += `👤 *Nombre:* ${nombre}\n`;
-    mensajeWhatsApp += `📧 *Correo:* ${correo}\n`;
-    mensajeWhatsApp += `📱 *Teléfono:* ${telefono}\n`;
-    mensajeWhatsApp += `📝 *Consulta:* ${mensajeTexto}`;
-    
-    const urlFormulario = `https://wa.me/${TELEFONO_WHATSAPP}?text=${encodeURIComponent(mensajeWhatsApp)}`;
-    window.open(urlFormulario, '_blank');
+    if (formularioContacto) {
+        formularioContacto.addEventListener('submit', function(event) {
+            event.preventDefault();
+            
+            const nombre = document.getElementById('nombreContacto').value;
+            const correo = document.getElementById('correoContacto').value;
+            const telefono = document.getElementById('telefonoContacto').value;
+            const mensajeTexto = document.getElementById('mensajeContacto').value;
+            
+            let mensajeWhatsApp = `¡Hola Amy Dent! 🌟 He enviado mis datos desde el formulario web:\n\n`;
+            mensajeWhatsApp += `👤 *Nombre:* ${nombre}\n`;
+            mensajeWhatsApp += `📧 *Correo:* ${correo}\n`;
+            mensajeWhatsApp += `📱 *Teléfono:* ${telefono}\n`;
+            mensajeWhatsApp += `📝 *Consulta:* ${mensajeTexto}`;
+            
+            const urlFormulario = `https://wa.me/${TELEFONO_WHATSAPP}?text=${encodeURIComponent(mensajeWhatsApp)}`;
+            window.open(urlFormulario, '_blank');
+        });
+    }
 });
